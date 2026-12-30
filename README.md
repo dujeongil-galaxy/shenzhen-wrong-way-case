@@ -95,6 +95,7 @@ Archiv zum Fortgang des Vorfalls von 2021 in Shenzhen, bei dem eine Fahrgastin v
 - [医生该救谁](https://dujeongil-galaxy.github.io/doctor-and-the-accused/)
 - [家庭教育 · 懂事孩子吃亏话题](https://dujeongil-galaxy.github.io/docile-kid-loses-out/)
 - [宗教治国与女性地位](https://dujeongil-galaxy.github.io/theocracy-and-women/)
+- [HPV疫苗：家长签字拒绝后学校仍施压](https://dujeongil-galaxy.github.io/hpv-vaccine-school-pressure/)
 
 ### 数据 · 观察 · 随笔
 
