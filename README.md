@@ -1,5 +1,7 @@
 # 深圳女子要求司机逆行事件后续档案
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 2021 年深圳女乘客要求网约车司机逆行事件的后续整理页。
 
 在线地址：https://dujeongil-galaxy.github.io/shenzhen-wrong-way-case/
